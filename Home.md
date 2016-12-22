@@ -1,10 +1,11 @@
 # Rebel Uprising
 
-### A Modpack for 1.9.4 Minecraft.
+### A Skyblock Modpack for 1.1 Minecraft.
 
 ### Description
 
 
 ### Credits
-* **Head Designer:** Mohron
-* **Tester:** 
+* **Lead Designer:** Mohron
+* **Co-Designer:** Longius
+* **Beta Testers:** 
