@@ -6,6 +6,6 @@
 
 
 ### Credits
-* **Lead Designer:** @Mohron
+* **Lead Designer:** Mohron
 * **Co-Designer:** Longius
 * **Beta Testers:** 
